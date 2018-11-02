@@ -1,0 +1,48 @@
+Running PHP unit tests locally requires a bit of set-up, so this is how it worked for me.
+
+Pre-requisites:
+ - composer
+ - running mysql with mysql_user and mysql_password that can create/alter databases
+ - wc_admin checked out in `$WC_ADMIN_DIR` (e.g. `/srv/www/wordpress-default/public_html/wp-content/plugins/wc-admin` if within VVV2)
+ - gutenberg in `$WC_ADMIN_DIR/../gutenberg`
+ - woocommerce in `$WC_ADMIN_DIR/../woocommerce`
+
+Script:
+```
+export WC_ADMIN_DIR=/srv/www/wordpress-default/public_html/wp-content/plugins/wc-admin
+export WP_TESTS_DIR=/tmp/wordpress-tests-lib
+export WP_CORE_DIR=/tmp/wordpress
+export DB_NAME=wc-admin_tests
+export MYSQL_USER=root
+export MYSQL_PASSWD=root
+
+
+rm -rf $WP_CORE_DIR
+rm -rf $WP_TESTS_DIR
+
+# DROP will return error if the db does not exist, safe to ignore
+mysql -u $MYSQL_USER -p$MYSQL_PASSWD -D $DB_NAME -e "DROP DATABASE $DB_NAME;"
+
+cd $WC_ADMIN_DIR
+composer install
+./bin/install-wp-tests.sh $DB_NAME $MYSQL_USER $MYSQL_PASSWD localhost latest
+# the last step fails here (no branch defined by Travis), perform it manually; this will be fixed once fix/751 is merged.
+
+cd $WC_ADMIN_DIR
+./vendor/bin/phpunit
+
+```
+
+After this setup step has finished, it should be sufficient to run unit tests just by running
+```
+
+cd $WC_ADMIN_DIR
+./vendor/bin/phpunit
+
+```
+
+This should run the unit tests using code in `$WC_ADMIN_DIR` against database $DB_NAME.
+
+
+Footnotes:
+ - normally, `WP_CORE_DIR` and `WP_TESTS_DIR` are defined differently in VVV (pointed to `/srv/www/wordpress-develop/public_html/src/` and `/srv/www/wordpress-develop/public_html/tests/phpunit/`, respectively), so this set up should not interfere/affect normal testing setup installation you may have on VVV.
