@@ -59,5 +59,5 @@ cd $WC_ADMIN_DIR
 
 Footnotes:
  - normally, `WP_CORE_DIR` and `WP_TESTS_DIR` are defined differently in VVV (pointed to `/srv/www/wordpress-develop/public_html/src/` and `/srv/www/wordpress-develop/public_html/tests/phpunit/`, respectively), so this set up should not interfere/affect normal testing setup installation you may have on VVV.
- - Similarly to WooCommerce, `composer install` only works for PHP 7.1+. For older PHP versions, it's probably best to install phpunit required for given PHP version and then run `phpunit` instead of `./vendor/bin/phpunit`
+ - Similarly to WooCommerce, `composer install` only works for PHP 7.1+. For older PHP versions, it's probably best to install phpunit required for given PHP version and add it to `PATH`, then run `phpunit` instead of `./vendor/bin/phpunit`
  - PHPUnit v7 would not work with wc-admin, as some classes in WC tests inherit from a class that was made `final` in PHPUnit v7.
