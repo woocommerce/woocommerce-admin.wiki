@@ -1,7 +1,7 @@
 Running PHP unit tests locally requires a bit of set-up, so this is how it worked for me.
 
 Pre-requisites:
- - PHP 7.1+
+ - PHP 7.1+ (see footnotes 2 and 3)
  - composer
  - running mysql with user `$MYSQL_USER` and password `$MYSQL_PASSWD` that can create/alter databases
  - wc_admin checked out in `$WC_ADMIN_DIR` (e.g. `/srv/www/wordpress-default/public_html/wp-content/plugins/wc-admin` if within VVV2)
@@ -58,6 +58,6 @@ cd $WC_ADMIN_DIR
 
 
 Footnotes:
- - normally, `WP_CORE_DIR` and `WP_TESTS_DIR` are defined differently in VVV (pointed to `/srv/www/wordpress-develop/public_html/src/` and `/srv/www/wordpress-develop/public_html/tests/phpunit/`, respectively), so this set up should not interfere/affect normal testing setup installation you may have on VVV.
- - Similarly to WooCommerce, `composer install` only works for PHP 7.1+. For older PHP versions, it's probably best to install phpunit required for given PHP version and add it to `PATH`, then run `phpunit` instead of `./vendor/bin/phpunit`
- - PHPUnit v7 would not work with wc-admin, as some classes in WC tests inherit from a class that was made `final` in PHPUnit v7.
+ 1. normally, `WP_CORE_DIR` and `WP_TESTS_DIR` are defined differently in VVV (pointed to `/srv/www/wordpress-develop/public_html/src/` and `/srv/www/wordpress-develop/public_html/tests/phpunit/`, respectively), so this set up should not interfere/affect normal testing setup installation you may have on VVV.
+ 2. Similarly to WooCommerce, `composer install` only works for PHP 7.1+. For older PHP versions, it's probably best to install phpunit required for given PHP version and add it to `PATH`, then run `phpunit` instead of `./vendor/bin/phpunit`
+ 3. PHPUnit v7 would not work with wc-admin, as some classes in WC tests inherit from a class that was made `final` in PHPUnit v7.
