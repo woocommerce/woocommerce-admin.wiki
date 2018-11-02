@@ -2,10 +2,12 @@ Running PHP unit tests locally requires a bit of set-up, so this is how it worke
 
 Pre-requisites:
  - composer
- - running mysql with mysql_user and mysql_password that can create/alter databases
+ - running mysql with user `$MYSQL_USER` and password `$MYSQL_PASSWD` that can create/alter databases
  - wc_admin checked out in `$WC_ADMIN_DIR` (e.g. `/srv/www/wordpress-default/public_html/wp-content/plugins/wc-admin` if within VVV2)
  - gutenberg in `$WC_ADMIN_DIR/../gutenberg`
  - woocommerce in `$WC_ADMIN_DIR/../woocommerce`
+
+Please note that database `$DB_NAME` will be dropped during this script, created again and erased on each test run.
 
 Script:
 ```
@@ -26,7 +28,7 @@ mysql -u $MYSQL_USER -p$MYSQL_PASSWD -D $DB_NAME -e "DROP DATABASE $DB_NAME;"
 cd $WC_ADMIN_DIR
 composer install
 ./bin/install-wp-tests.sh $DB_NAME $MYSQL_USER $MYSQL_PASSWD localhost latest
-# the last step fails here (no branch defined by Travis), perform it manually; this will be fixed once fix/751 is merged.
+# the last step fails here (no branch defined by Travis); this will be fixed once fix/751 is merged.
 
 cd $WC_ADMIN_DIR
 ./vendor/bin/phpunit
@@ -42,6 +44,16 @@ cd $WC_ADMIN_DIR
 ```
 
 This should run the unit tests using code in `$WC_ADMIN_DIR` against database $DB_NAME.
+
+To run only one test file, you can specify the file path for phpunit, e.g.:
+
+```
+
+cd $WC_ADMIN_DIR
+./vendor/bin/phpunit tests/reports/class-wc-tests-reports-orders.php
+
+```
+
 
 
 Footnotes:
