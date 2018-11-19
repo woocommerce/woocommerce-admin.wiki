@@ -15,7 +15,7 @@ Script:
 export WC_ADMIN_DIR=/srv/www/wordpress-default/public_html/wp-content/plugins/wc-admin
 export WP_TESTS_DIR=/tmp/wordpress-tests-lib
 export WP_CORE_DIR=/tmp/wordpress
-export DB_NAME=wc_admin_tests
+export DB_NAME=wc_admin_test
 export MYSQL_USER=root
 export MYSQL_PASSWD=root
 
