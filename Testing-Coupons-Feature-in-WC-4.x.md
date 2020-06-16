@@ -21,7 +21,7 @@
 * Confirm coupon is visible on **WooCommerce > Marketing > Coupons**
 * Confirm able to perform coupon management actions like **search, filter, edit, trash**
 
-Flow 3 -  Disable Coupon Management
+### Flow 3 -  Disable Coupon Management
 
 * Setup a new site with 4.x
 * [Ensure coupon management is enabled](https://docs.woocommerce.com/document/coupon-management/) 
@@ -29,7 +29,7 @@ Flow 3 -  Disable Coupon Management
 * Now go and [disable coupon management](https://docs.woocommerce.com/document/coupon-management/)
 * Confirm **WooCommerce > Marketing > Coupons** is not visible (note it will require a page refresh after saving the option for the menu items to update so you will need to click on another page or refresh - it does the same thing for the coupon menu in the existing location)
 
-Flow 4 - Recommended Coupon Extensions
+### Flow 4 - Recommended Coupon Extensions
 
 * Setup a new site with 4.x
 * [Ensure coupon management is enabled](https://docs.woocommerce.com/document/coupon-management/) 
@@ -41,7 +41,7 @@ Flow 4 - Recommended Coupon Extensions
 * Now go and [disable Marketplace Suggestions](https://docs.woocommerce.com/document/marketing-hub/#section-4)
 * Go back to **WooCommerce > Marketing > Coupons** and confirm the Recommended Extensions card is not visible
 
-Flow 5 - Install Recommended Coupon Extension
+### Flow 5 - Installed Recommended Extension
 
 * Setup a new site with 4.x
 * [Ensure coupon management is enabled](https://docs.woocommerce.com/document/coupon-management/) 
@@ -52,7 +52,7 @@ Flow 5 - Install Recommended Coupon Extension
 * Navigate to WooCommerce > Marketing > Coupons and confirm that the extension is no longer listed as a recommendation.
 
 
-Flow 6 - WooCommerce Knowledge Base
+### Flow 6 - WooCommerce Knowledge Base
 
 * Setup a new site with 4.x
 * [Ensure coupon management is enabled](https://docs.woocommerce.com/document/coupon-management/) 
