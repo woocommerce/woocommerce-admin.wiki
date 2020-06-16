@@ -34,7 +34,7 @@
 * Setup a new site with 4.x
 * [Ensure coupon management is enabled](https://docs.woocommerce.com/document/coupon-management/) 
 * [Ensure Marketplace Suggestions option is enabled](https://docs.woocommerce.com/document/marketing-hub/#section-4) 
-* Navigate to WooCommerce > Marketing > Coupons
+* Navigate to **WooCommerce > Marketing > Coupons**
 * Confirm Recommended Extensions card is visible and populated with recommendations
 * Click on a recommendation to be given the option to purchase
 * Confirm back button redirects you back to **WooCommerce > Marketing > Coupons**
@@ -46,7 +46,7 @@
 * Setup a new site with 4.x
 * [Ensure coupon management is enabled](https://docs.woocommerce.com/document/coupon-management/) 
 * [Ensure Marketplace Suggestions option is enabled](https://docs.woocommerce.com/document/marketing-hub/#section-4) 
-* Navigate to WooCommerce > Marketing > Coupons
+* Navigate to **WooCommerce > Marketing > Coupons**
 * Confirm Recommended Extensions card is visible and populated with recommendations
 * Click on a recommendation and follow process to purchase and install an extension or manually upload one https://wordpress.org/support/article/managing-plugins/#manual-upload-via-wordpress-admin 
 * Navigate to WooCommerce > Marketing > Coupons and confirm that the extension is no longer listed as a recommendation.
