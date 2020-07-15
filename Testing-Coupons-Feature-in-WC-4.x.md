@@ -37,7 +37,7 @@
 * [Ensure coupon management is enabled](https://docs.woocommerce.com/document/coupon-management/) 
 * [Ensure Marketplace Suggestions option is enabled](https://docs.woocommerce.com/document/marketing-hub/#section-4) 
 * Navigate to **WooCommerce > Marketing > Coupons**
-* Confirm Recommended Extensions card is visible and populated with recommendations
+* [Confirm Recommended Extensions card is visible and populated with recommendations](https://d.pr/i/1XidZh)
 * Click on a recommendation to be given the option to purchase
 * Confirm back button redirects you back to **WooCommerce > Marketing > Coupons**
 * Now go and [disable Marketplace Suggestions](https://docs.woocommerce.com/document/marketing-hub/#section-4)
@@ -49,10 +49,9 @@
 * [Ensure coupon management is enabled](https://docs.woocommerce.com/document/coupon-management/) 
 * [Ensure Marketplace Suggestions option is enabled](https://docs.woocommerce.com/document/marketing-hub/#section-4) 
 * Navigate to **WooCommerce > Marketing > Coupons**
-* Confirm Recommended Extensions card is visible and populated with recommendations
+* [Confirm Recommended Extensions card is visible and populated with recommendations](https://d.pr/i/1XidZh)
 * Click on a recommendation and follow process to purchase and install an extension or manually upload one https://wordpress.org/support/article/managing-plugins/#manual-upload-via-wordpress-admin 
 * Navigate to WooCommerce > Marketing > Coupons and confirm that the extension is no longer listed as a recommendation.
-
 
 ### Flow 6 - WooCommerce Knowledge Base
 
@@ -64,12 +63,20 @@
 * Confirm that the “Knowledgebase Articles” card is visible
 * Confirm that article can be clicked on and that you are directed to the article on WooCommerce.com
 
+### Flow 7 - Profile Colours Picked up by Marketing Pages
+
+* Setup a new site with 4.x
+* [Change your profile color scheme](https://www.siteground.com/tutorials/wordpress/color-scheme/)
+* Navigate to **WooCommerce > Marketing** and **WooCommerce > Marketing > Coupons**
+* Confirm color schemes are adjusted to accommodate profile color scheme changes
+
 ### Technical Notes
 
+* Currently setup using a "coupons" feature flag, targeted at **development** and **plugin** (but not core)
 * `wc_admin_show_legacy_coupon_menu` option controls if the legacy menu item is present. Set to “1” to show (or delete it).
-* `woocommerce_admin_features` filter can be used to disable the feature completely and revert to legacy coupon menu location.
-* If the “marketing” feature is disable the coupon filter will also be disable.
-* If people disable the marketing menu items by menu items filter then coupons won’t show.
+* This can be disabled by setting the `coupons` feature flag to `false` - example using a filter https://gist.github.com/jconroy/e21c146aefa4301397b65d430f80dc05
+* If people disable the marketing feature we disable coupon feature
+* [Additional menu items can be added like so](https://gist.github.com/jconroy/b97289eb6ad2843feb15bfd1fba4196a)
 
 ### WooCommerce Core e2e
 
