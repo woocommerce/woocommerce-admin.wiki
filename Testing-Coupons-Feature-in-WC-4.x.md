@@ -10,7 +10,7 @@
 * The notice should close, you should be redirected to **WooCommerce > Marketing > Coupons** and legacy menu item **WooCommerce > Coupons** should no longer be available.
 * Navigate to any other admin page
 * Confirm the notice no longer appears
-* Navigate to **WooCommerce > Marketing** > Coupons**
+* Navigate to **WooCommerce > Marketing > Coupons**
 
 ### Flow 2 - Add Coupons
 
