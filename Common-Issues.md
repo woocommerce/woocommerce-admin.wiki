@@ -17,3 +17,19 @@ A recent [change](https://github.com/composer/composer/commit/b574f10d9d68acfeb8
 ...vagrant-hostsupdater/HostsUpdater.rb:126:in ``digest': no implicit conversion of nil into String (TypeError)
 ```
 You might be running with an unsupported version of Vagrant. Please check VVV's [requirements](https://github.com/Varying-Vagrant-Vagrants/VVV#minimum-system-requirements).
+
+
+### Timeout/404 errors while running e2e tests
+```
+ Store owner can complete onboarding wizard › can complete the product types section
+
+    TimeoutError: waiting for function failed: timeout 30000ms exceeded
+
+      1 | export const waitForElementCount = function ( page, domSelector, count ) {
+    > 2 | 	return page.waitForFunction(
+        | 	            ^
+      3 | 		( domSelector, count ) => {
+      4 | 			return document.querySelectorAll( domSelector ).length === count;
+      5 | 		},
+```
+Timeout or 404 errors while e2e signals that the existing build is broken. Run `npm install && npm run clean && npm run build` to generate a fresh build. It should also be noted that some of our npm scripts also removes the current build, so it's a good practice to always run a build before running e2e tests.
