@@ -10,7 +10,7 @@ This page aims to document a comprehensive list of known issues, commonly encoun
   Composer\Package\RootPackageInterface $rootPackage, Composer\Installer\InstallationManager $installationManager, $targ
   etDir, $scanPsrPackages = false, $suffix = '')
 ```
-A recent [change](https://github.com/composer/composer/commit/b574f10d9d68acfeb8e36cad0b0b25a090140a3b#diff-67d1dfefa9c7b1c7e0b04b07274628d812f82cd82fae635c0aeba643c02e8cd8) in composer released in `2.0.7` had made our autoloader incomptable with the new `AutoloadGenerator` signature. In the meantime, try to downgrade to older composer version `2.0.6` using `composer self-update 2.0.6`.
+A recent [change](https://github.com/composer/composer/commit/b574f10d9d68acfeb8e36cad0b0b25a090140a3b#diff-67d1dfefa9c7b1c7e0b04b07274628d812f82cd82fae635c0aeba643c02e8cd8) in composer released in `2.0.7` had made our autoloader incompatible with the new `AutoloadGenerator` signature. In the meantime, try to downgrade to older composer version `2.0.6` using `composer self-update 2.0.6`.
 
 ### VVV: HostsUpdater vagrant plugin error
 ```
@@ -45,4 +45,4 @@ npm ERR! errno 1
 npm ERR! @woocommerce/e2e-environment@0.1.6 test:e2e: `bash ./bin/wait-for-build.sh && ./bin/e2e-test-integration.js`
 npm ERR! Exit status 1
 ```
-Check your docker, is it running? While the script says `Docker container is still being built`, it is not actually responsible for running docker, it's just waiting for an existing docker instance to respond. Run `npm run docker:up` if it's not.
+Check your docker, is it running? While the script says `Docker container is still being built`, it is not actually responsible for running docker; it's just waiting for an existing docker instance to respond. Run `npm run docker:up` if it's not.
