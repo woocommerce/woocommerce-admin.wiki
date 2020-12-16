@@ -16,7 +16,7 @@ A recent [change](https://github.com/composer/composer/commit/b574f10d9d68acfeb8
 ```
 ...vagrant-hostsupdater/HostsUpdater.rb:126:in ``digest': no implicit conversion of nil into String (TypeError)
 ```
-You might be running with an unsupported version of Vagrant. Please check VVV's [requirements](https://github.com/Varying-Vagrant-Vagrants/VVV#minimum-system-requirements).
+You might be running with an unsupported version of Vagrant. At the time of writing, I confirm that VVV works with Vagrant 2.2.7. Please check VVV's [requirements](https://github.com/Varying-Vagrant-Vagrants/VVV#minimum-system-requirements).
 
 
 ### Timeout/404 errors while running e2e tests
