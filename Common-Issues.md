@@ -18,6 +18,14 @@ A recent [change](https://github.com/composer/composer/commit/b574f10d9d68acfeb8
 ```
 You might be running with an unsupported version of Vagrant. At the time of writing, I confirm that VVV works with Vagrant 2.2.7. Please check VVV's [requirements](https://github.com/Varying-Vagrant-Vagrants/VVV#minimum-system-requirements).
 
+### VVV: `install-wp-tests.sh` error 
+```
+mysqladmin: CREATE DATABASE failed; error: 'Access denied for user 'wp'@'localhost' to database 'wordpress-one-tests''
+```
+Fix
+- Open mysql with `sudo mysql`
+- Run `GRANT ALL PRIVILEGES ON * . * TO 'wp'@'localhost';` you can exit by typing `exit;`.
+- Run the `install-wp-tests.sh` script again.
 
 ### Timeout/404 errors while running e2e tests
 ```
