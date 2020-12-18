@@ -1,3 +1,13 @@
+## Using Docker
+
+```
+npm run test:php
+```
+
+Further information can be found in the [README](https://github.com/woocommerce/woocommerce-admin/blob/main/docker/wc-admin-php-test-suite/readme.md).
+
+## Using VVV or similar
+
 Running PHP unit tests locally requires a bit of set-up, so this is how it worked for me.
 
 Pre-requisites:
