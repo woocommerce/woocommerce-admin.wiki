@@ -15,7 +15,7 @@ Pre-requisites:
  - composer
  - running mysql with user `$MYSQL_USER` and password `$MYSQL_PASSWD` that can create/alter databases
  - wc_admin checked out in `$WC_ADMIN_DIR` (e.g. `/srv/www/wordpress-default/public_html/wp-content/plugins/wc-admin` if within VVV2)
- - woocommerce in `$WC_ADMIN_DIR/../woocommerce`
+ - woocommerce development environment in `$WC_ADMIN_DIR/../woocommerce`. Here's [how to](https://github.com/woocommerce/woocommerce/wiki/How-to-set-up-WooCommerce-development-environment) set it up
 
 Please note that database `$DB_NAME` will be dropped during this script, created again and erased on each test run.
 
@@ -27,13 +27,6 @@ export WP_CORE_DIR=/tmp/wordpress
 export DB_NAME=wc_admin_test
 export MYSQL_USER=root
 export MYSQL_PASSWD=root
-
-
-rm -rf $WP_CORE_DIR
-rm -rf $WP_TESTS_DIR
-
-# DROP will return error if the db does not exist, safe to ignore
-mysql -u $MYSQL_USER -p$MYSQL_PASSWD -D $DB_NAME -e "DROP DATABASE $DB_NAME;"
 
 cd $WC_ADMIN_DIR
 composer install
