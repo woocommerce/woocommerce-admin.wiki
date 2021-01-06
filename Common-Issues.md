@@ -54,3 +54,73 @@ npm ERR! @woocommerce/e2e-environment@0.1.6 test:e2e: `bash ./bin/wait-for-build
 npm ERR! Exit status 1
 ```
 Check your docker, is it running? While the script says `Docker container is still being built`, it is not actually responsible for running docker; it's just waiting for an existing docker instance to respond. Run `npm run docker:up` if it's not.
+
+### Generate a test zip for the plugin
+This can be used to upload to a test site.
+```sh
+npm run test:zip
+```
+Note that the generated test zip:
+- uses the 'plugin' config
+- also changes the local config to 'plugin', so you need to rerun `npm i & npm start` locally.
+
+### Set up WooCommerce Payments dev mode
+Add this to `wp-config.php`:
+```php
+define( 'WCPAY_DEV_MODE', true );
+```
+See https://docs.woocommerce.com/document/payments/testing/dev-mode.
+
+### WooCommerce Admin install timestamp
+To get the install timestamp (used in `wc_admin_active_for()` in `NoteTraits` for example) try this SQL:
+```sql
+SELECT * FROM wp_options WHERE option_name = 'woocommerce_admin_install_timestamp'
+```
+
+### Reset the onboarding wizard
+Delete the `woocommerce_onboarding_profile` option:
+```sql
+DELETE FROM wp_options WHERE option_name = 'woocommerce_onboarding_profile'
+```
+
+### Enable tracks debugging in the console:
+```
+localStorage.setItem( 'debug', 'wc-admin:tracks' );
+```
+and set Chrome's log level verbose to checked.
+
+### Running PHP unit tests using Vagrant (VVV)
+1. SSH into Vagrant box (`vagrant ssh`)
+1. `cd /srv/www/<WP_INSTANCE>/public_html/wp-content/plugins/woocommerce-admin`
+1. Set up: `bin/install-wp-tests.sh wc-admin-tests root root`
+1. Fast tests: `./vendor/bin/phpunit --group fast`
+1. All tests: `./vendor/bin/phpunit`
+You might need to `composer install` if `phpunit` doesn't exist.
+
+### Running end-to-end (E2E) tests
+Make sure you're connected to the A8C VPN if appropriate.
+```sh
+npm run docker up
+npm run test:e2e-dev
+```
+
+### Show the welcome modal again
+Delete the option `woocommerce_task_list_welcome_modal_dismissed`:
+```sql
+DELETE FROM wp_options WHERE option_name = 'woocommerce_task_list_welcome_modal_dismissed'
+```
+
+### Testing a WooCommerce Admin subpackage
+By creating a test plugin:
+```sh
+npm run build
+cd packages/PACKAGE_NAME
+npm link
+cd ../..
+npm run create-wc-extension
+cd ../PACKAGE_NAME_TEST
+npm install
+npm link @woocommerce/PACKAGE_NAME
+npm start
+```
+
