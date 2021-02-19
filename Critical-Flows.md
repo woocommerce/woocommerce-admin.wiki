@@ -47,12 +47,14 @@ Activity Panel Area
 ### Store Managment Links
 
 <img src="https://i.imgur.com/IDbVwPN.png" width="50%"/>
+
 - [ ] Verify they are not shown when setup checklist is being shown
 - [ ] Verify when setup checklist is done/hidden that the links are shown.
 
 ### Stats Overview
 
 <img src="https://i.imgur.com/R4YrGvS.png" width="50%"/>
+
 - [ ] Interact with display options and verify they function as expected
 - [ ] Click on a summary number and confirm you are directed the the appropriate analytics report
 - [ ] Optional: Connect via Jetpack through this component if shown.
@@ -60,6 +62,7 @@ Activity Panel Area
 ### Inbox
 
 <img src="https://i.imgur.com/RZucwuW.png" width="50%"/>
+
 - [ ] Interact with some notes, do an action.
 - [ ] Dismiss a single note
 - [ ] Dismiss All Notes
@@ -67,6 +70,7 @@ Activity Panel Area
 ## Task Managment Area
 
 <img src="https://i.imgur.com/xWRI1Fr.png" width="50%"/>
+
 - [ ] If items are shown, like the orders panel, interact with the component.
 
 ## WooCommerce Core Flows
@@ -99,12 +103,14 @@ Again it is very helpful to have created at least one test order, and updated it
 With those test orders in mind, perform the following:
 
 - [ ] Verify the Summary Numbers / Performance Indicators look correct
-<img src="https://i.imgur.com/Z0DpDDX.png" width="50%"/>
 
+<img src="https://i.imgur.com/Z0DpDDX.png" width="50%"/>
 
 - [ ] Adjust the Date Range filter on the analytics overview page and verify the page updates as expected.
 - [ ] Interact with the elipsis menu in the Perofrmance Indicators section. Toggle stats on/off, rename seciton, and move the section down.
+
 <img src="https://i.imgur.com/zJFrzgt.png" width="50%"/>
+
 - [ ] Under the charts section, toggle between line and bar charts
 - [ ] Under Leaderboards section, toggle a leaderboard off or on
 - [ ] Hard refresh the page and verify order changes in sections, names, and summary number, chart, and leaderboard selections are persisted.
