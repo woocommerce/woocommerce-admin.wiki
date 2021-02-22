@@ -1,6 +1,6 @@
-## Critical Flows
+## Smoke Tests
 
-Testing instructions for critical flows can be found in the [Critical Flows](https://github.com/woocommerce/woocommerce-admin/wiki/Critical-Flows) wiki page.
+Testing instructions for smoke tests can be found in the [Smoke Tests](https://github.com/woocommerce/woocommerce-admin/wiki/Smoke-Tests) wiki page.
 
 ## New Features
 
