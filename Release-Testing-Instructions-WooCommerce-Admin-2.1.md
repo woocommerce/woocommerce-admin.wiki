@@ -4,7 +4,7 @@ To set up the test environment:
 * Install and activate the [WP Crontrol](https://href.li/?https://wordpress.org/plugins/wp-crontrol/) plugin.
 * Install and activate the [WooCommerce](https://href.li/?https://wordpress.org/plugins/woocommerce/) plugin.
 * SKIP the onboarding wizard after WooCommerce is activated.
-* Install and activate the WooCommerce Admin plugin using the woocommerce-admin.zip in the [Github Releases](https://github.com/woocommerce/woocommerce-admin/releases). Use the release titled with the `-plugin` suffix.
+* Install and activate the WooCommerce Admin plugin, using the `woocommerce-admin.zip` file in the [Github Releases](https://github.com/woocommerce/woocommerce-admin/releases). Use the release titled with the `-plugin` suffix.
 
 ## Smoke Test Checklist
 
