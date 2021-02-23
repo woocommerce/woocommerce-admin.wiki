@@ -19,7 +19,6 @@ Testing instructions for new features can be found under **2.1.0** section of th
 
 * Have the WP phpMyAdmin plugin installed and enabled
 * Select **WP-phpMyAdmin** in the left navigation, and click **Enter phpMyAdmin**
-* Select the database name and then click **SQL** in the top navigation
-![](https://cdn-std.droplr.net/files/acc_1112159/QMSMsz)
-* It should say **Run SQL query/queries on database DB_NAME:**
+* Select the database name and then click **SQL** in the top navigation - [screenshot](https://cdn-std.droplr.net/files/acc_1112159/QMSMsz)
+* It should say **Run SQL query/queries on database DB_NAME:** - [screenshot](https://d.pr/i/Ry9WKi)
 * Paste any SQL queries in the input field and click **Go**, this will run the SQL queries
