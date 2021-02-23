@@ -21,5 +21,5 @@ Testing instructions for new features can be found under **2.1.0** section of th
 * Select **WP-phpMyAdmin** in the left navigation, and click **Enter phpMyAdmin**
 * Select the database name and then click **SQL** in the top navigation
 ![](https://cdn-std.droplr.net/files/acc_1112159/QMSMsz)
-* It should say **Run SQL query/queries on database <selected DB name>:**
+* It should say **Run SQL query/queries on database DB_NAME:**
 * Paste any SQL queries in the input field and click **Go**, this will run the SQL queries
