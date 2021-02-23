@@ -4,7 +4,9 @@ We have created a checklist of items for performing a smoke test of a WooCommerc
 
 On a new test site ( Jurassic Ninja or Atomic Ephmeral ), test out the onboarding flow to ensure no regressions have occured.
 
-Onboarding can be initialized from the URL `/wp-admin/admin.php?page=wc-admin&path=%2Fsetup-wizard`.
+Onboarding can be initialized either by:
+* Navigating to **WooCommerce** -> **Settings** -> **Help**, and pressing the **Setup Wizard** button.
+* Using the URL `/wp-admin/admin.php?page=wc-admin&path=%2Fsetup-wizard`.
 
 - [ ] Standard Flow, no “test” on business step. Use “Home, Furniture, Garden” as the industry
 <img src="https://i.imgur.com/LE1Auwb.png" width="50%"/>
