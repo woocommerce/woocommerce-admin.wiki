@@ -141,7 +141,7 @@ The Help panel on Home screen provides links to online documentation hosted on w
 
 <img src="https://user-images.githubusercontent.com/9312929/109258605-867ef880-7835-11eb-95e1-c8aa9e932058.png" width="50%"/>
 
-- [ ] Ensure each of the menu items links to appropriate documentation on woocommerce.com.
+- [ ] Ensure each of the menu items link to appropriate documentation on woocommerce.com.
 
 ## Other WooCommerce Admin Functionality
 
