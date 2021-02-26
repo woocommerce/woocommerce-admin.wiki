@@ -135,6 +135,14 @@ Select a report with data and verify basic analytics functionaity works.
 - [ ] Adjust default date range
 - [ ] Save and hard refresh to verify settings have been persisted.
 
+## Help Panel
+
+The Help panel on Home screen provides links to online documentation hosted on woocommerce.com
+
+<img src="https://user-images.githubusercontent.com/9312929/109258605-867ef880-7835-11eb-95e1-c8aa9e932058.png" width="50%"/>
+
+- [ ] Ensure each of the menu items links to appropriate documentation on woocommerce.com.
+
 ## Other WooCommerce Admin Functionality
 
 - [ ] Load the Marketing Overview Page wp-admin/admin.php?page=wc-admin&path=%2Fmarketing
