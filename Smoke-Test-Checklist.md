@@ -87,12 +87,13 @@ Going Through these flows will also populate data for Analytics testing.
 - [ ] Create an order ( back end )
 - [ ] Edit an Order Status
 - [ ] When on the various admin screens for the above, interact with the Activity Panel links ( Inbox and Help )
-wc_admin_daily job
+
+## wc_admin_daily job
 
 WooCommerce Admin has a daily cron job that powers logic in various areas, but especially the Inbox. The [WP Crontrol plugin](https://wordpress.org/plugins/wp-crontrol/) is quite useful for triggering the job manually. Running the job manually will also trigger any ActionScheduler jobs that might be lingering for Analytics testing ( as will just navigating around on your test site )
 
 - [ ] Running the daily job and verify no errors or warnings are logged.
-- [ ] Note that new Inbox notifications have been created after running the job ( typical expectation for a new site, existing test sites this might not happen )
+- [ ] Note that new Inbox notifications have been created after running the job (typical expectation for a new site, existing test sites this might not happen)
 
 ## WooCommerce Analytics Flows
 
@@ -147,3 +148,17 @@ The Help panel on Home screen provides links to online documentation hosted on w
 
 - [ ] Load the Marketing Overview Page wp-admin/admin.php?page=wc-admin&path=%2Fmarketing
 - [ ] Load the Customers page wp-admin/admin.php?page=wc-admin&path=%2Fcustomers
+
+## Plugin Integration
+
+With a new WordPress site, install an unsupported version of WooCommerce. An unsupported version is less than the prerequisite version listed in the [README](https://github.com/woocommerce/woocommerce-admin#prerequisites). Note: .zip Downloads available [here](https://wordpress.org/plugins/woocommerce/advanced/) under Previous Versions. 
+
+- [ ] Try to activate WooCommerce Admin from the WordPress plugin screen. It should immediately deactivate.
+
+## Gutenberg
+
+Install the [Gutenberg plugin](https://wordpress.org/plugins/gutenberg/)
+
+- [] Perform a task from the [Onboarding Profile Wizard Flows](#onboarding-profile-wizard-flows).
+- [] Perform a task from the [Home Screen](#home-screen).
+- [] Perform a task from the [WooCommerce Analytics Flows](#woocommerce-analytics-flows).
