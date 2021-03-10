@@ -159,6 +159,6 @@ With a new WordPress site, install an unsupported version of WooCommerce. An uns
 
 Install the [Gutenberg plugin](https://wordpress.org/plugins/gutenberg/)
 
-- [] Perform a task from the [Onboarding Profile Wizard Flows](#onboarding-profile-wizard-flows).
-- [] Perform a task from the [Home Screen](#home-screen).
-- [] Perform a task from the [WooCommerce Analytics Flows](#woocommerce-analytics-flows).
+- [ ] Perform a task from the [Onboarding Profile Wizard Flows](#onboarding-profile-wizard-flows).
+- [ ] Perform a task from the [Home Screen](#home-screen).
+- [ ] Perform a task from the [WooCommerce Analytics Flows](#woocommerce-analytics-flows).
