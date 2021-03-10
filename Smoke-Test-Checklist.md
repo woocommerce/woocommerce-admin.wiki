@@ -149,7 +149,7 @@ The Help panel on Home screen provides links to online documentation hosted on w
 - [ ] Load the Marketing Overview Page wp-admin/admin.php?page=wc-admin&path=%2Fmarketing
 - [ ] Load the Customers page wp-admin/admin.php?page=wc-admin&path=%2Fcustomers
 
-## Plugin Integration
+## Unsupported WooCommerce Version
 
 With a new WordPress site, install an unsupported version of WooCommerce. An unsupported version is less than the prerequisite version listed in the [README](https://github.com/woocommerce/woocommerce-admin#prerequisites). Note: .zip Downloads available [here](https://wordpress.org/plugins/woocommerce/advanced/) under Previous Versions. 
 
