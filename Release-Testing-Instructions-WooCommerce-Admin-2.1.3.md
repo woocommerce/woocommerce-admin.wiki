@@ -5,7 +5,7 @@ To set up the test environment:
 * Install and activate the [WP phpMyAdmin](https://wordpress.org/plugins/wp-phpmyadmin-extension/) plugin.
 * Install and activate the [WooCommerce](https://href.li/?https://wordpress.org/plugins/woocommerce/) plugin.
 * SKIP the onboarding wizard after WooCommerce is activated.
-* Install and activate the WooCommerce Admin plugin, using the `woocommerce-admin.zip` file in the [Github Releases](https://github.com/woocommerce/woocommerce-admin/releases). Use the release titled with the `-plugin` suffix ([2.1 beta 1 release](https://github.com/woocommerce/woocommerce-admin/releases/tag/v2.1.0-beta.1-plugin)).
+* Install and activate the WooCommerce Admin using by downloading woocommerce-admin.zip from the 2.1.3-plugin heading on the [Github Releases](https://github.com/woocommerce/woocommerce-admin/releases) page. [Direct Download Link](https://href.li/?https://github.com/woocommerce/woocommerce-admin/releases/download/v2.1.3-plugin/woocommerce-admin.zip)
 
 ## Smoke Test Checklist
 
