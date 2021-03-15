@@ -1,0 +1,9 @@
+**Contribution**
+- [Common Issues](https://github.com/woocommerce/woocommerce-admin/wiki/Common-Issues)
+- [Running PHP Unit Tests](https://github.com/woocommerce/woocommerce-admin/wiki/Running-PHP-unit-tests)
+- [Smoke Test Checklist](https://github.com/woocommerce/woocommerce-admin/wiki/Smoke-Test-Checklist)
+
+**Release Notes**
+- [Release Testing Instructions](https://github.com/woocommerce/woocommerce-admin/wiki/Release-Testing-Instructions)
+  - [2.1.3](https://github.com/woocommerce/woocommerce-admin/wiki/Release-Testing-Instructions-WooCommerce-Admin-2.1.3)
+  - [2.1](https://github.com/woocommerce/woocommerce-admin/wiki/Release-Testing-Instructions-WooCommerce-Admin-2.1)
