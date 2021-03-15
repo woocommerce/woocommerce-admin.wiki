@@ -11,11 +11,9 @@ On a new test site ( Jurassic Ninja or Atomic Ephmeral ), test out the onboardin
 - [ ] Standard Flow, no “test” on business step. Use “Home, Furniture, Garden” as the industry
 <img src="https://i.imgur.com/LE1Auwb.png" width="50%"/>
 
-- [ ] Variant A: US based address, Fashion Industry
-<img src="https://i.imgur.com/bMxTd4U.png" width="50%"/>
-
-- [ ] Variant B: US based address, Food Industry
+- [ ] Free business features flow: a US based address or one of these (`BR | FR | ID | GB | DE | VN | CA | PL | MY | AU | NG | GR | BE | PT | DK | SE | JP`)
 <img src="https://i.imgur.com/1IveWGW.png" width="50%"/>
+
 
 When testing any of these onboarding flows, maybe mix it up with some of these options:
 
