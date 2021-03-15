@@ -11,9 +11,10 @@ On a new test site ( Jurassic Ninja or Atomic Ephmeral ), test out the onboardin
 - [ ] Standard Flow, no “test” on business step. Use “Home, Furniture, Garden” as the industry
 <img src="https://i.imgur.com/LE1Auwb.png" width="50%"/>
 
-- [ ] Free business features flow: a US based address or one of these (`BR | FR | ID | GB | DE | VN | CA | PL | MY | AU | NG | GR | BE | PT | DK | SE | JP`)
+- [ ] Free business features flow: a US based address or one of these (AU, CA, GB, IE, PR, BR, FR, ID, DE, VN, PL, NG, GR, BE, PT, DK, SE, JP and NZ)
+     - [ ] Variant A: Woocommerce Payments is listed as a business feature for US based address or AU, CA, GB, IE, PR and NZ.
+     - [ ] Variant B: Woocommerce Payments is **not** listed as a business feature for a France based address or BR, ID, DE, VN, PL, NG, GR, BE, PT, DK, SE, JP
 <img src="https://i.imgur.com/1IveWGW.png" width="50%"/>
-
 
 When testing any of these onboarding flows, maybe mix it up with some of these options:
 
