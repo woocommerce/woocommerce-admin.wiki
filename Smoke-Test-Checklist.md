@@ -13,7 +13,7 @@ If using Jurassic Ninja, remove the Jetpack plugin before proceeding.
 - [ ] Standard Flow, no “test” on business step. Use “Home, Furniture, Garden” as the industry
 <img src="https://i.imgur.com/LE1Auwb.png" width="50%"/>
 
-- [ ] Free business features flow: a US based address or one of these (AU, CA, GB, IE, PR, BR, FR, ID, DE, VN, PL, NG, GR, BE, PT, DK, SE, JP and NZ)
+- [ ] Free business features flow: a US based address or one of these (AU, CA, GB, IE, PR, BR, FR, ID, DE, VN, PL, NG, GR, BE, PT, DK, SE, JP, IE, and NZ)
      - [ ] Variant A: Woocommerce Payments is listed as a business feature for US based address or AU, CA, GB, IE, PR and NZ.
      - [ ] Variant B: Woocommerce Payments is **not** listed as a business feature for a France based address or BR, ID, DE, VN, PL, NG, GR, BE, PT, DK, SE, JP
 <img src="https://i.imgur.com/1IveWGW.png" width="50%"/>
