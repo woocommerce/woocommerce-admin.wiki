@@ -6,7 +6,7 @@ Onboarding can be initialized either by:
 * Navigating to **WooCommerce** -> **Settings** -> **Help**, and pressing the **Setup Wizard** button.
 * Using the URL `/wp-admin/admin.php?page=wc-admin&path=%2Fsetup-wizard`.
 
-On a new test site ( Jurassic Ninja or Atomic Ephmeral ), test out the onboarding flow to ensure no regressions have occured.
+On a new test site ( Jurassic Ninja or Atomic Ephmeral ), test out the onboarding flow to ensure no regressions have occurred.
 
 If using Jurassic Ninja, remove the Jetpack plugin before proceeding.
 
@@ -15,9 +15,9 @@ If using Jurassic Ninja, remove the Jetpack plugin before proceeding.
 
 - [ ] Free business features flow: a US based address or one of these (AU, CA, GB, IE, PR, BR, FR, ID, DE, VN, PL, NG, GR, BE, PT, DK, SE, JP, IE, and NZ)
 * Note that the first variants are for the non **WooCommerce Admin plugin version**, when just testing WooCommerce.
-     - [ ] Variant A: Woocommerce Payments is listed as a business feature for US or PR based address.
-     - [ ] Variant B: Woocommerce Payments is **not** listed as a business feature for a France based address or BR, ID, DE, VN, PL, NG, GR, BE, PT, DK, SE, JP, AU, CA, GB, IE and NZ.
-     - [ ] Variant C: Using the **WooCommerce Admin plugin version** with WooCommerce: Woocommerce Payments is listed as a business feature for AU, CA, GB, IE and NZ.
+     - [ ] Variant A: WooCommerce Payments is listed as a business feature for US or PR based address.
+     - [ ] Variant B: WooCommerce Payments is **not** listed as a business feature for a France based address or BR, ID, DE, VN, PL, NG, GR, BE, PT, DK, SE, JP, AU, CA, GB, IE and NZ.
+     - [ ] Variant C: Using the **WooCommerce Admin plugin version** with WooCommerce: WooCommerce Payments is listed as a business feature for AU, CA, GB, IE and NZ.
 <img src="https://i.imgur.com/1IveWGW.png" width="50%"/>
 
 When testing any of these onboarding flows, maybe mix it up with some of these options:
@@ -49,7 +49,7 @@ Activity Panel Area
 - [ ] Verify the display toggle works as expected for 1 or 2 column view
 - [ ] Verify the Help Menu works as expected
 
-### Store Managment Links
+### Store Management Links
 
 <img src="https://i.imgur.com/IDbVwPN.png" width="50%"/>
 
@@ -72,7 +72,7 @@ Activity Panel Area
 - [ ] Dismiss a single note
 - [ ] Dismiss All Notes
 
-## Task Managment Area
+## Task Management Area
 
 <img src="https://i.imgur.com/xWRI1Fr.png" width="50%"/>
 
@@ -123,15 +123,15 @@ With those test orders in mind, perform the following:
 
 ### Other Analytics Reports
 
-Select a report with data and verify basic analytics functionaity works.
+Select a report with data and verify basic analytics functionality works.
 
 - [ ] Interact with date range picker
 - [ ] Clicking on a summary number adjusts the chart
 - [ ] Select a long date range, quarter to date, verify you can change the period on the chart
 - [ ] If applicable search in the table
 - [ ] Try a CSV download
-- [ ] Toggle visibility on table columns via elipsis menu
-- [ ] Interact with adbvanced filters
+- [ ] Toggle visibility on table columns via ellipsis menu
+- [ ] Interact with advanced filters
 
 ### Analytics Settings
 
