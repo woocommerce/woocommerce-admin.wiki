@@ -29,3 +29,12 @@ The following two new features/bug fixes should also be tested. You can use a te
 -   Once on home screen the **Set up shipping costs** task should show as finished
 -   Click on the task again
 -   It should now redirect to the shipping settings page.
+
+### New Google Ads & Listings Extension
+
+- On a new WooCommerce site/install
+- Go through all the onboarding steps till we reach `Included business features`
+- Ensure the plugin shows up correctly with the right naming and select it as the only extension to add
+![image](https://user-images.githubusercontent.com/11388669/117138107-7be75f00-ada2-11eb-9077-c839cee2155e.png)
+- Continue and confirm the `plugins were successfully activated` notice shows up
+- Finish onboarding and confirm that the extension was actually activated
