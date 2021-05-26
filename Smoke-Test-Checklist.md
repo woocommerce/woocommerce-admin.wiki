@@ -16,7 +16,7 @@ If using Jurassic Ninja, remove the Jetpack plugin before proceeding.
 - [ ] Free business features flow: a US based address or one of these (AU, CA, GB, IE, PR, BR, FR, ID, DE, VN, PL, NG, GR, BE, PT, DK, SE, JP, IE, and NZ)
 * Note that the first variants are for the non **WooCommerce Admin plugin version**, when just testing WooCommerce.
      - [ ] Variant A: WooCommerce Payments is listed as a business feature for US or PR based address.
-     - [ ] Variant B: WooCommerce Payments is **not** listed as a business feature for a France based address or BR, ID, DE, VN, PL, NG, GR, BE, PT, DK, SE, JP, AU, CA, GB, IE and NZ.
+     - [ ] Variant B: WooCommerce Payments is **not** listed as a business feature for a France based address or BR, ID, VN, PL, NG, GR, BE, PT, DK, SE, and JP.
      - [ ] Variant C: Using the **WooCommerce Admin plugin version** with WooCommerce: WooCommerce Payments is listed as a business feature for AU, CA, GB, IE and NZ.
 <img src="https://i.imgur.com/1IveWGW.png" width="50%"/>
 
