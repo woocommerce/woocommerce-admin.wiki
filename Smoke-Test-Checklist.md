@@ -15,7 +15,6 @@ If using Jurassic Ninja, remove the Jetpack plugin before proceeding.
 Note that the first variants are for the non **WooCommerce Admin plugin version**, when just testing WooCommerce.
    - [ ] Variant A: WooCommerce Payments is listed as a business feature for US or PR based address.
    - [ ] Variant B: WooCommerce Payments is **not** listed as a business feature for addresses based in BR, ID, VN, PL, NG, GR, BE, PT, DK, SE, and JP.
-   - [ ] Variant C: Using the **WooCommerce Admin plugin version** with WooCommerce: WooCommerce Payments is listed as a business feature for AU, CA, GB, IE and NZ.
 
 When testing any of these onboarding flows, maybe mix it up with some of these options:
 
