@@ -32,7 +32,8 @@ When testing any of these onboarding flows, maybe mix it up with some of these o
 
 ### Setup Check List
 
-If you installed woo in a way that results in the setup check list not to be shown by default, it can be toggled on/off by visiting Orders > Help.
+If you installed woo in a way that results in the setup check list not to be shown by default, it can be toggled on/off by visiting Settings > Help.
+
 <img src="https://i.imgur.com/IbTaVVj.png" width="50%"/>
 
 - [ ] Complete all steps on setup checklist. This has many different options such as payment methods, product entry etc. Try to mix it up a bit!
