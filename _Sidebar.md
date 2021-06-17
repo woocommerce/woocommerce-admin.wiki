@@ -4,6 +4,7 @@
 - [Common Issues](https://github.com/woocommerce/woocommerce-admin/wiki/Common-Issues)
 - [Running PHP Unit Tests](https://github.com/woocommerce/woocommerce-admin/wiki/Running-PHP-unit-tests)
 - [Smoke Test Checklist](https://github.com/woocommerce/woocommerce-admin/wiki/Smoke-Test-Checklist)
+- [WooCommerce Admin Test Helper](https://github.com/woocommerce/woocommerce-admin-test-helper)
 
 **Release Notes**
 - [Release Testing Instructions](https://github.com/woocommerce/woocommerce-admin/wiki/Release-Testing-Instructions)
