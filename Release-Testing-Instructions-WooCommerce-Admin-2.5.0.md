@@ -1,9 +1,6 @@
-## Critical Flow Tests
-Please perform the tests outlined in the following areas:
+## Smoke Test Checklist
 
-- [Onboarding Profile Wizard Flows](https://github.com/woocommerce/woocommerce-admin/wiki/Smoke-Test-Checklist#onboarding-profile-wizard-flows)
-- [Home Screen Flows](https://github.com/woocommerce/woocommerce-admin/wiki/Smoke-Test-Checklist#home-screen)
-- [Gutenberg Flows](https://github.com/woocommerce/woocommerce-admin/wiki/Smoke-Test-Checklist#gutenberg)
+Testing instructions for smoke tests can be found in the [Smoke Test Checklist](https://github.com/woocommerce/woocommerce-admin/wiki/Smoke-Test-Checklist) wiki page.
 
 ## New Feature Tests
 The following new features/bug fixes should also be tested. You can use a test site from the above test flows to perform these tests.
