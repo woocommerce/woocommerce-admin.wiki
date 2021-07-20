@@ -5,7 +5,7 @@ Testing instructions for smoke tests can be found in the [Smoke Test Checklist](
 ## New Feature Tests
 The following new features/bug fixes should also be tested. You can use a test site from the above test flows to perform these tests.
 
-### Fix WC Home crash when the Analytics is disabled.
+### Fix WC Home crash when the Analytics is disabled #7343
 
 1. Navigate to WooCommerce -> Settings -> Advanced -> Features. Uncheck Analytics and save the changes.
 2. Navigate to WooCommerce -> Home and confirm the page loads without an error.
