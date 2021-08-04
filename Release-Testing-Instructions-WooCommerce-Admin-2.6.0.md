@@ -7,9 +7,8 @@ The following new features/bug fixes should also be tested. You can use a test s
 
 ### Match stock status value in CSV download to table #7284
 
-1. Clone this branch and run npm start
-2. Add some products and set stock value.
-3. Place an order and make it completed.
-4. Navigate to Analytics -> Stocks
-5. Click the Download button.
-6. Open the downloaded file and confirm the status values match the table.
+1. Add some products and set stock value.
+2. Place an order and make it completed.
+3. Navigate to Analytics -> Stocks
+4. Click the Download button.
+5. Open the downloaded file and confirm the status values match the table.
