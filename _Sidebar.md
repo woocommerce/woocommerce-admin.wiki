@@ -8,6 +8,7 @@
 
 **Release Notes**
 - [Release Testing Instructions](https://github.com/woocommerce/woocommerce-admin/wiki/Release-Testing-Instructions)
+  - [2.8.0](https://github.com/woocommerce/woocommerce-admin/wiki/Release-Testing-Instructions-WooCommerce-Admin-2.8.0)
   - [2.7.0](https://github.com/woocommerce/woocommerce-admin/wiki/Release-Testing-Instructions-WooCommerce-Admin-2.7.0)
   - [2.6.0](https://github.com/woocommerce/woocommerce-admin/wiki/Release-Testing-Instructions-WooCommerce-Admin-2.6.0)
   - [2.5.0](https://github.com/woocommerce/woocommerce-admin/wiki/Release-Testing-Instructions-WooCommerce-Admin-2.5.0)
