@@ -8,7 +8,7 @@ The following new features/bug fixes should also be tested. You can use a test s
 
 ### Store Profiler and Product task - include Subscriptions #7734
 
-##### Feature: turned off
+##### Feature: turned off (this is the default shipping experience as of `2.8.0-beta.2`)
 
 1. Deactivate and delete `WooCommerce Payments` if you have it installed.
 2. Go to the 3rd step of the store profiler (`Product Types`).
