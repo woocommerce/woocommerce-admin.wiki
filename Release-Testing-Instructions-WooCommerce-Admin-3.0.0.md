@@ -4,6 +4,14 @@ Testing instructions for smoke tests can be found in the [Smoke Test Checklist](
 
 ## New Feature Tests
 
+### Fix PHP Warning on 'Add new product' page
+
+0. On a Jurassic Ninja site.
+1. Go to **WooCommerce** > **Home**.
+2. Press **Add my products** in the task list.
+3. Press **Add manually**.
+4. No PHP warning should be visible.
+
 ### Onboarding Workflow - Add number of employees field
 
 1. Go to step 4 of the OBW (Business details).
