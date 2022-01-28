@@ -13,8 +13,8 @@ If using Jurassic Ninja, remove the Jetpack plugin before proceeding.
 <img src="https://i.imgur.com/1IveWGW.png" width="50%"/>
 
 Note that the first variants are for the non **WooCommerce Admin plugin version**, when just testing WooCommerce.
-   - [ ] Variant A: WooCommerce Payments is listed as a business feature for US or PR based address.
-   - [ ] Variant B: WooCommerce Payments is **not** listed as a business feature for addresses based in BR, ID, VN, PL, NG, GR, BE, PT, DK, SE, and JP.
+   - [ ] Variant A: WooCommerce Payments is listed as a business feature for US or PR based address **not selling CBD products**.
+   - [ ] Variant B: WooCommerce Payments is **not** listed as a business feature for addresses based in BR, ID, VN, PL, NG, GR, BE, PT, DK, SE, and JP **or** selling CBD products.
 
 When testing any of these onboarding flows, maybe mix it up with some of these options:
 
