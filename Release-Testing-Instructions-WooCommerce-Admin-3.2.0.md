@@ -48,8 +48,8 @@ Testing instructions for smoke tests can be found in the [Smoke Test Checklist](
 ### Enhance report chart i18n support #8129
 
 1. Go to **Analytics > Overview**
-2. Observe chart texts show normally in English/site language.
-3. Select different "stats" by click on the 3 dots on the right hand and enabling other stats, now repeat step 2 until all options are confirmed.
+2. Observe chart texts for the months when hovering over the graphs, that they show normally in English/site language.
+3. Select different "Date range" options, and repeat step 2 until all months are confirmed.
 4. Go to **Settings > General**
 5. Change the "Site Language" to another languages like "Português do Brasil"
 6. Repeat 1 ~ 3 steps
