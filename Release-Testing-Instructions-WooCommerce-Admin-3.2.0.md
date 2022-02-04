@@ -51,7 +51,7 @@ Testing instructions for smoke tests can be found in the [Smoke Test Checklist](
 2. Observe chart texts for the months when hovering over the graphs, that they show normally in English/site language.
 3. Select different "Date range" options, and repeat step 2 until all months are confirmed.
 4. Go to **Settings > General**
-5. Change the "Site Language" to another languages like "Português do Brasil"
+5. Change the "Site Language" to another languages like "Português do Brasil" (See example of the updated month [here](https://user-images.githubusercontent.com/4344253/148490407-6b7f4ce6-d4c6-4202-8002-3b3f98ec3114.png))
 6. Repeat 1 ~ 3 steps
 
 ### Add MailPoet to Installed marketing extensions #8091
