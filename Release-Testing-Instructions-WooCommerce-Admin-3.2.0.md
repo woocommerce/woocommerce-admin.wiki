@@ -4,6 +4,16 @@ Testing instructions for smoke tests can be found in the [Smoke Test Checklist](
 
 ## New Feature Tests 
 
+### Make $customer_id public again #8371
+
+1. Download and install [WooCommerce Square](https://woocommerce.com/document/woocommerce-square/) plugin
+2. Go to Plugins > WooCommerce Square > Configure
+3. Enable sandbox mode and setup sandbox account with Square
+4. Go to WooCommerce > Settings > Payments and enable Square payments
+5. Create a test product
+6. Attempt to purchase the product via customer facing UI using WooCommerce Square payments. You can use the [test credit cards here](https://developer.squareup.com/docs/devtools/sandbox/payments#card-present-success-state-values)
+7. Make sure purchase is successful
+
 ### WooCommerce Payments task in new task list experiment
 
 1. On a new WooCommerce site finish the onboarding flow and make sure to select WooCommerce Payments under the free features in the **Business Details** step.
