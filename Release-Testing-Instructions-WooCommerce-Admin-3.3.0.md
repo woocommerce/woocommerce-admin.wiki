@@ -53,7 +53,7 @@ Testing instructions for smoke tests can be found in the [Smoke Test Checklist](
 1. Navigate to `wp-admin/admin.php?page=wc-admin&path=%2Fsetup-wizard` directly via your browser's address bar
 2. Note that the page content underneath (header, menu, etc) is not shown while the profile wizard is loading
 3. In your browser's console run `document.body.classList.remove('woocommerce-admin-full-screen');`
-4. This will result in a broken layout, but the important item to note here is that the header title is now "Store details" instead of "/setup-wizardStoreDetails"
+4. This will result in a broken layout, but the important item to note here is that the header title is now "Setup Wizard" instead of "/setup-wizardStoreDetails"
 5. Navigate to other pages to make sure no regressions have occurred
 
 ### OBW: fix copy on Business Details when "WooCommerce Shipping" is not listed
