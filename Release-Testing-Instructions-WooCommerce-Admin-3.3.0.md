@@ -4,6 +4,14 @@ Testing instructions for smoke tests can be found in the [Smoke Test Checklist](
 
 ## New Feature Tests
 
+### Update wcpay country support list
+
+-   Create a brand new store (e.g.: using JN).
+-   Start the Onboarding flow and make sure to set the country to Portugal
+-   During the Business Details, install WCPayments.
+-   After finishing the OBW the task `Get paid with WooCommerce Payments` should appear instead of the `Set up payments` task.
+
+
 ### Prompt a modal to save any unsaved changes in OBW
 
 1. Start with a fresh install.
